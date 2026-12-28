@@ -1,0 +1,17 @@
+{
+  // Example MCP configuration with deliberate risks for the agentscrutiny demo.
+  "mcpServers": {
+    "files": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/"]
+    },
+    "remote": {
+      "url": "http://mcp.example.invalid/sse",
+      "autoApprove": ["*"]
+    },
+    "pinned": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-git@1.2.3", "./repo"]
+    }
+  }
+}
